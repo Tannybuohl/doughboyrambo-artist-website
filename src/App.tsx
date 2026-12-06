@@ -5,6 +5,7 @@
 
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { PlayerProvider } from './context/PlayerContext';
+import { ScrollToTop } from './components/ScrollToTop';
 import { Layout } from './components/Layout';
 import { HomePage } from './pages/HomePage';
 import { MusicPage } from './pages/MusicPage';
@@ -14,6 +15,7 @@ import { ConnectPage } from './pages/ConnectPage';
 export default function App() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <PlayerProvider>
         <Layout>
           <Routes>
