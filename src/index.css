@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Unbounded", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Commissioner", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-canvas: #0B0910;
+  --color-surface: #13101C;
+  --color-surface-elevated: #1A1527;
+  --color-violet-primary: #A078FF;
+  --color-pink-accent: #FB4D9A;
+}
+
+@layer base {
+  html {
+    background-color: #0B0910;
+    color: #FFFFFF;
+    font-family: "Commissioner", ui-sans-serif, system-ui, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #0B0910;
+    color: #FFFFFF;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: "Unbounded", ui-sans-serif, system-ui, sans-serif;
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #A078FF;
+    outline-offset: 2px;
+  }
+}

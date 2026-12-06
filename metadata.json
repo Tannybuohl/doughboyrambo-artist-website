@@ -1,0 +1,6 @@
+{
+  "name": "DoughBoyRambo Artist Website",
+  "description": "Official artist website for DoughBoyRambo (@darealgloryboy), rapper, vocalist, and songwriter from Decatur, Georgia, USA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
